@@ -1,0 +1,50 @@
+[
+    {
+        "id": "A0",
+        "name": "Admin One",
+        "username": "admin1",
+        "password": "25f43b1486ad95a1398e3eeb3d83bc4010015fcc9bedb35b432e00298d5021f7",
+        "email": "admin1@email.com",
+        "role": "admin"
+    },
+    {
+        "id": "BA0",
+        "name": "Booking Agent One",
+        "username": "agent1",
+        "password": "cd5078be17d044d575d02e11b9f77b2c9a3f053872d0484c752009a83f8b6dd8",
+        "email": "agent1@email.com",
+        "role": "agent"
+    },
+    {
+        "id": "P0",
+        "name": "Passenger One",
+        "username": "pass1",
+        "password": "e6c3da5b206634d7f3f3586d747ffdb36b5c675757b380c6a5fe5c570c714349",
+        "email": "pass1@email.com",
+        "role": "passenger"
+    },
+    {
+        "id": "A1",
+        "name": "Admin Two",
+        "username": "admin2",
+        "password": "admin2",
+        "email": "admin2@email.com",
+        "role": "admin"
+    },
+    {
+        "id": "BA1",
+        "name": "Booking Agent Two",
+        "username": "agent2",
+        "password": "27d0d02378cc27e88dfe61c6f84dab41ab044874ff56f33c7986ed2a4de98d26",
+        "email": "agent2@email.com",
+        "role": "agent"
+    },
+    {
+        "id": "P1",
+        "name": "Passenger Two",
+        "username": "pass2",
+        "password": "1ba3d16e9881959f8c9a9762854f72c6e6321cdd44358a10a4e939033117eab9",
+        "email": "pass2@email.com",
+        "role": "passenger"
+    }
+]

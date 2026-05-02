@@ -1,0 +1,14 @@
+[
+    {
+        "id": "PL0",
+        "firstName": "Pilot",
+        "lastName": "One",
+        "assignedFlight": ""
+    },
+    {
+        "id": "PL1",
+        "firstName": "Pilot",
+        "lastName": "Two",
+        "assignedFlight": ""
+    }
+]

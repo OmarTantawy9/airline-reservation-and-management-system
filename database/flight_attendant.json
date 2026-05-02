@@ -1,0 +1,14 @@
+[
+    {
+        "id": "FA0",
+        "firstName": "Flight Attendant",
+        "lastName": "One",
+        "assignedFlight": ""
+    },
+    {
+        "id": "FA1",
+        "firstName": "Flight Attendant",
+        "lastName": "Two",
+        "assignedFlight": ""
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "reservationId": "R0",
+        "passengerId": "P0",
+        "flightNumber": "AA123",
+        "seatNumber": "1B",
+        "ticketPrice": 120.0,
+        "paymentMethod": "Credit Card",
+        "paymentDetails": "XXXX-XXXX-XXXX-1234",
+        "status": "Cancelled"
+    },
+    {
+        "reservationId": "R1",
+        "passengerId": "P0",
+        "flightNumber": "AA123",
+        "seatNumber": "1A",
+        "ticketPrice": 120.0,
+        "paymentMethod": "Paypal",
+        "paymentDetails": "pass1@paypal.com",
+        "status": "Confirmed"
+    }
+]
